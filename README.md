@@ -55,11 +55,7 @@ T2/                     diagnostic du cas de base
 T3/                     supervision du cas de base
 T4/                     performance (graphe d'événements temporisé)
 T5/                     variante « Tool puis Mem » (voir T5/README.md)
-verification_independante.py   recalcul indépendant des résultats
-Rapport_MiniProjet_MAS.pdf     rapport
-Fiche_Lecture_E3.pdf, Fiche_Lecture_E4.pdf   fiches de lecture
-Presentation_MiniProjet_MAS.pptx             exposé
+verification_independante.py  
 requirements.txt        dépendances (NumPy, Matplotlib)
 ```
 
-T1 à T4 décrivent le cas de base et ne sont pas modifiés par la variante T5.
